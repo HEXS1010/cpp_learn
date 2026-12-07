@@ -27,7 +27,7 @@ int main() {
     Node* p = node_1;
 
     while(p != nullptr) {
-        cout << p->data << " -> ";
+        cout << "data: " << p->data << " next: " << p->next << endl;
         p = p->next;
     }
 
