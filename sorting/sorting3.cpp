@@ -16,7 +16,6 @@ int main() {
     int kecil;
 
     terkecil(arr, 4, kecil);
-
     cout << kecil << endl;
     return 0;
 }
