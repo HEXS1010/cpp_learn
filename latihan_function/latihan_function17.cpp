@@ -12,7 +12,6 @@ int terbesar(int a[], int n) {
             mx = a[i];
         }
     }
-
     return mx;
 };
 
